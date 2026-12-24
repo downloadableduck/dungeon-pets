@@ -7,6 +7,7 @@ public final class DungeonPetsFabricClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         DungeonPetsClient.clientInit();
+        DungeonPetsClient.registerRenderers();
         // This entrypoint is suitable for setting up client-specific logic, such as rendering.
     }
 }
